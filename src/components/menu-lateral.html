@@ -1,0 +1,89 @@
+<aside class="app-sidebar bg-dark shadow" data-bs-theme="dark">
+  <!-- Nome do sistema -->
+  <div class="sidebar-brand">
+    <a href="/" class="brand-link">
+      <span class="brand-text fw-light">RH Edu</span>
+    </a>
+  </div>
+
+  <div class="sidebar-wrapper">
+    <nav class="mt-2" aria-label="Menu principal">
+      <!-- Lista principal com suporte a submenus -->
+      <ul
+        class="nav sidebar-menu flex-column"
+        data-lte-toggle="treeview"
+        data-accordion="true"
+      >
+        <!-- Menu simples -->
+        <li class="nav-item">
+          <a href="/" class="nav-link" aria-current="page">
+            <i class="nav-icon bi bi-speedometer2" aria-hidden="true"></i>
+            <p>Painel</p>
+          </a>
+        </li>
+
+        <!-- Menu com submenu -->
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="nav-icon bi bi-folder" aria-hidden="true"></i>
+            <p>
+              Cadastros
+              <i class="nav-arrow bi bi-chevron-right" aria-hidden="true"></i>
+            </p>
+          </a>
+
+          <!-- Itens do submenu -->
+          <ul class="nav nav-treeview">
+            <li class="nav-item">
+              <a href="#servidores" class="nav-link">
+                <i class="nav-icon bi bi-people" aria-hidden="true"></i>
+                <p>Servidores</p>
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#escolas" class="nav-link">
+                <i class="nav-icon bi bi-buildings" aria-hidden="true"></i>
+                <p>Escolas</p>
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#cargos" class="nav-link">
+                <i class="nav-icon bi bi-person-badge" aria-hidden="true"></i>
+                <p>Cargos</p>
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <!-- Outro menu com submenu -->
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="nav-icon bi bi-file-earmark-text" aria-hidden="true"></i>
+            <p>
+              Relatórios
+              <i class="nav-arrow bi bi-chevron-right" aria-hidden="true"></i>
+            </p>
+          </a>
+
+          <ul class="nav nav-treeview">
+            <li class="nav-item">
+              <a href="#relatorio-servidores" class="nav-link">
+                <i class="nav-icon bi bi-list-ul" aria-hidden="true"></i>
+                <p>Lista de servidores</p>
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#relatorio-escolas" class="nav-link">
+                <i class="nav-icon bi bi-list-ul" aria-hidden="true"></i>
+                <p>Lista de escolas</p>
+              </a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</aside>
